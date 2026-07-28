@@ -16,6 +16,9 @@ import { appIndexStyles } from './app-index.styles';
 
 @customElement('app-index')
 export class AppIndex extends LitElement {
+  createRenderRoot() {
+    return this;
+  }
   static styles = [appIndexStyles];
 
   firstUpdated() {

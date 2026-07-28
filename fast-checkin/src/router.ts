@@ -115,15 +115,9 @@ export const router = new Router({
   routes: [
     {
       path: resolveRouterPath(),
-      title: 'Home',
+      title: 'Check-In',
       render: () => html`<app-home></app-home>`,
-    },
-    {
-      path: resolveRouterPath('about'),
-      title: 'About',
-      load: () => import('./pages/app-about/app-about.js'),
-      render: () => html`<app-about></app-about>`,
-    },
+    }
   ],
 });
 
